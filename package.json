@@ -1,0 +1,53 @@
+{
+  "name": "ponzu-gif-cdn",
+  "version": "1.0.0",
+  "description": "Ponzu GIF CDN - Anime, manga ve gaming içerikleri için modern CDN API",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "gif",
+    "cdn",
+    "api",
+    "anime",
+    "manga",
+    "gaming",
+    "random",
+    "image",
+    "video",
+    "media",
+    "waifu",
+    "meme",
+    "nsfw",
+    "sfw",
+    "ponzu",
+    "krostdev",
+    "krost"
+  ],
+  "author": "Ponzu",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ponzu/ponzu-gif-cdn"
+  },
+  "bugs": {
+    "url": "https://github.com/ponzu/ponzu-gif-cdn/issues"
+  },
+  "homepage": "https://cdnekle.animesaga.com.tr",
+  "dependencies": {
+    "axios": "^1.13.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
